@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Books</string>
+
+    <string name="book_list_screen_title">Books</string>
+    <string name="book_details_screen_title">Book Details</string>
+
+    <string name="unknown_author">Unknown Author</string>
+</resources>
